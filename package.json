@@ -1,0 +1,23 @@
+{
+  "name": "midnight-jazz-theme",
+  "displayName": "Midnight Jazz",
+  "description": "A warm dark theme built from an Onyx and Olive Wood palette.",
+  "version": "1.0.0",
+  "publisher": "davesaah",
+  "engines": { "vscode": "^1.70.0" },
+  "categories": ["Themes"],
+  "keywords": ["dark", "brown", "warm", "coffee", "minimal"],
+  "repository": {
+    "type": "git",
+    "url": "https://codeberg.org/davesaah/code-midnight-jazz-theme"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Midnight Jazz",
+        "uiTheme": "vs-dark",
+        "path": "./themes/midnight-jazz-color-theme.json"
+      }
+    ]
+  }
+}
